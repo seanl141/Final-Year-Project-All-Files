@@ -1,0 +1,32 @@
+# Build/output
+fyp/out/
+fyp/run/
+lighttpd/tests/tmp/
+build/
+out/
+tmp/
+
+# Logs
+*.log
+*.out
+
+# TLS / ECH generated material
+*.key
+*.crt
+*.pem
+*.ech
+*.bin
+
+# Local/editor files
+.codex
+.DS_Store
+
+# Ignore odd accidental file
+-
+
+# If these are separate repos or vendored trees you do not want in this repo
+lawlorse-final-year-project/
+
+
+# PDFs if you do not want to version report artefacts
+*.pdf
